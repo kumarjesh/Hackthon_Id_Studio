@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build & TypeScript cache outputs
+dist/
+dist-ssr/
+*.tsbuildinfo
+
+# Local environment secrets (keep .env.example tracked)
+.env
+.env.*
+!.env.example
+
+# Vercel local metadata
+.vercel/
+
+# Logs & editor files
+logs/
+*.log
+*.local
+.DS_Store
+Thumbs.db
