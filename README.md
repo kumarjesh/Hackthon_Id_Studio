@@ -22,7 +22,7 @@ An interactive 3D lanyard badge & event pass generator built with **React**, **T
 3. **Add Environment Variables** in **Vercel Project Settings -> Environment Variables**:
    - `SUPABASE_URL` — your Supabase project URL (`https://...supabase.co`)
    - `SUPABASE_SERVICE_ROLE_KEY` — your Supabase `service_role` secret key (server-side only for `/api/*` functions, never exposed to browsers)
-4. **Deploy!** Open your Vercel URL:
+4. **Deploy!** `vercel.json` also schedules a daily Vercel Cron ping (`0 9 * * *` -> `/api/health`) that runs a lightweight `SELECT` on `public.hackathons` so Supabase Free projects stay active. Open your Vercel URL:
    - Organizers open **Customize Event -> Cloud & Share**, enter a slug (e.g. `acme-hack-2027`) and an **Organizer Edit PIN**, and click **Publish & Get Share Link**.
    - Share the generated **Attendee Link** (`?org=acme-hack-2027&attendee=1`) with participants.
 

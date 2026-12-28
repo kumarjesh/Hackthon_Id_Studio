@@ -5,5 +5,11 @@
       "source": "/h/:slug",
       "destination": "/index.html"
     }
+  ],
+  "crons": [
+    {
+      "path": "/api/health",
+      "schedule": "0 9 * * *"
+    }
   ]
 }
